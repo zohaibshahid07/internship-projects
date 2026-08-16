@@ -352,7 +352,8 @@ The projects helped develop skills in:
 
 # 👤 Author
 
-**Zohaib Shahid**
+**Mirza Zohaib Shahid**
+
 Machine Learning Internship Projects — 2026
 
 ---
